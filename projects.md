@@ -31,10 +31,10 @@ title: "Projects"
 
 <details class="proj-details">
 <summary>More details</summary>
-<p> <b><ul>Objectives:</b> <br>Dog owners often struggle to detect early signs of cognitive dysfunction in aging pets or understand how specific factors contribute to common diseases, lacking simple tools for proactive care.
+<p> <b>Objectives:</b> <br>Dog owners often struggle to detect early signs of cognitive dysfunction in aging pets or understand how specific factors contribute to common diseases, lacking simple tools for proactive care.
 This project addresses these challenges through two core achievements: (1)delivering personalized cognitive dysfunction predictions via interactive questionnaires that track health changes over time (including 6-month follow-ups), and (2) providing tailored regression-based recommendations of the user’s dog breed to mitigate nine key physical diseases by analyzing user-selected variables. Leveraging over 40,000 samples from Dog Aging Project.org, it transforms research data into an accessible app that empowers owners with actionable insights for better canine health outcomes.
 <br>
-<b>Implementation:</b>
+<ul><b>Implementation:</b>
   <br>
 <b>Data Preparation</b>
   <li>Used SQL to combine and clean Dog Aging Project datasets by filtering data based on requirements and joining multiple tables to create a database of dogs’ health, behavior, and lifestyle.</li>
