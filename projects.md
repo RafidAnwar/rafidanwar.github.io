@@ -29,19 +29,47 @@ title: "Projects"
 <li>Built reproducible workflows with MLflow, automated tests and Docker, deployed to Azure App Service via GitHub Actions CI/CD.</li>
 </ul>
 
-<!-- DETAILS: remove the comment markers and write more about the project
 <details class="proj-details">
 <summary>More details</summary>
-<p>PASTE A LONGER DESCRIPTION HERE: goals, data, architecture, results.</p>
+<p> <b>Objectives:</b> Dog owners often struggle to detect early signs of cognitive dysfunction in aging pets or understand how specific factors contribute to common diseases, lacking simple tools for proactive care.
+This project addresses these challenges through two core achievements: (1) delivering personalized cognitive dysfunction predictions via interactive questionnaires that track health changes over time (including 6-month follow-ups), and (2) providing tailored regression-based recommendations of the user’s dog breed to mitigate nine key physical diseases by analyzing user-selected variables. Leveraging over 40,000 samples from Dog Aging Project.org, it transforms research data into an accessible app that empowers owners with actionable insights for better canine health outcomes.
+<b>Implementation:</b>
+Data Preparation
+•	Used SQL to combine and clean Dog Aging Project datasets by filtering data based on requirements and joining multiple tables to create a database of dogs’ health, behavior, and lifestyle.
+•	Loaded and explored the database using Pandas, performing exploratory data analysis (EDA), including descriptive statistics and visualization of key variables related to canine aging and health.
+Feature Selection and Analysis
+•	Applied Pearson's R and Spearman's Rho correlation analyses to identify impactful variables associated with nine physical diseases and cognitive dysfunction.
+•	Performed feature importance ranking using logistic regression and decision tree regressors from scikit-learn, selecting optimal predictors for modeling.
+Model Development
+•	Built two predictive regression models with StatsModels and scikit-learn: one for forecasting cognitive dysfunction risk (using owner questionnaire based on CSLB inputs) and another for generating disease prevention recommendations based on selected variables.
+•	Evaluated models with cross-validation, metrics (e.g., R², MSE), and interpretability checks to validate performance and generalizability.
+Application Deployment
+•	Built and deployed a cross-platform Streamlit application for dog health analytics, with interactive questionnaires, follow-up assessments, breed-specific disease cautions, cognitive dysfunction predictions and disease prevention recommendations.
+•	Used Docker for reproducible deployment of the complete pipeline across Windows, macOS, and Linux, including dependency management, runtime configuration, and error handling for reliable distribution and execution.
+MLOps implementation: 
+• Integrated MLflow to track machine learning experiments, compare Linear Regression, Ridge 
+Regression, and Random Forest models, log hyperparameters and evaluation metrics (MAE, 
+RMSE, R²), and manage serialized model artifacts for reproducible training. 
+• Dockerized the Streamlit application by creating a Dockerfile and configuring the application 
+environment, enabling consistent execution across local and cloud environments. 
+• Implemented GitHub Actions workflows triggered by pushes and pull requests to the main 
+branch, automating code-quality checks using Ruff, unit testing with Pytest, and Docker image 
+build validation. 
+• Automated Docker image builds and publishing to Docker Hub, followed by Azure App Service 
+restarts to pull and deploy updated application images whenever changes are pushed or merged 
+into the main branch. 
+• Deployed the containerized Streamlit application to Microsoft Azure App Service, integrating the 
+trained ML model to provide interactive canine cognitive dysfunction predictions. Webapp url > 
+https://dap-analytic-avengers.azurewebsites.net 
+</p>
 </details>
--->
 
-<!-- PICTURES: upload images to the main folder (e.g. dap1.png), then remove the markers
 <div class="proj-media">
-<figure><img src="/dap1.png" alt="Screenshot"><figcaption>Add a caption.</figcaption></figure>
-<figure><img src="/dap2.png" alt="Architecture diagram"><figcaption>Add a caption.</figcaption></figure>
+<figure><img src="/msc/dog1.png" alt="Screenshot"><figcaption>User interface.</figcaption></figure>
+<figure><img src="/msc/dog2.png" alt="Screenshot"><figcaption> CSLB Analysis.</figcaption></figure>
+<figure><img src="/msc/dog3.png" alt="Screenshot"><figcaption>Regression analysis.</figcaption></figure>
 </div>
--->
+
 
 <!-- VIDEO (YouTube): remove the markers and replace VIDEO_ID with the part after v= in the YouTube link
 <div class="video-wrap">
