@@ -34,22 +34,22 @@ title: "Projects"
 <p> <b>Objectives:</b> <br>Dog owners often struggle to detect early signs of cognitive dysfunction in aging pets or understand how specific factors contribute to common diseases, lacking simple tools for proactive care.
 This project addresses these challenges through two core achievements: (1)delivering personalized cognitive dysfunction predictions via interactive questionnaires that track health changes over time (including 6-month follow-ups), and (2) providing tailored regression-based recommendations of the user’s dog breed to mitigate nine key physical diseases by analyzing user-selected variables. Leveraging over 40,000 samples from Dog Aging Project.org, it transforms research data into an accessible app that empowers owners with actionable insights for better canine health outcomes.
 <br>
-<ul><b>Implementation:</b>
+<b>Implementation:</b>
   <br>
 <b>Data Preparation</b>
-  <li>Used SQL to combine and clean Dog Aging Project datasets by filtering data based on requirements and joining multiple tables to create a database of dogs’ health, behavior, and lifestyle.</li>
-  <li>Loaded and explored the database using Pandas, performing exploratory data analysis (EDA), including descriptive statistics and visualization of key variables related to canine aging and health.</li><br>
+  <ul><li>Used SQL to combine and clean Dog Aging Project datasets by filtering data based on requirements and joining multiple tables to create a database of dogs’ health, behavior, and lifestyle.</li>
+  <li>Loaded and explored the database using Pandas, performing exploratory data analysis (EDA), including descriptive statistics and visualization of key variables related to canine aging and health.</li></ul><br>
 <b>Feature Selection and Analysis</b>
-  <li>Applied Pearson's R and Spearman's Rho correlation analyses to identify impactful variables associated with nine physical diseases and cognitive dysfunction.</li>
-  <li>Performed feature importance ranking using logistic regression and decision tree regressors from scikit-learn, selecting optimal predictors for modeling.</li><br>
+  <ul><li>Applied Pearson's R and Spearman's Rho correlation analyses to identify impactful variables associated with nine physical diseases and cognitive dysfunction.</li>
+  <li>Performed feature importance ranking using logistic regression and decision tree regressors from scikit-learn, selecting optimal predictors for modeling.</li></ul><br>
 <b>Model Development</b>
-  <li>Built two predictive regression models with StatsModels and scikit-learn: one for forecasting cognitive dysfunction risk (using owner questionnaire based on CSLB inputs) and another for generating disease prevention recommendations based on selected variables.</li>
-  <li>Evaluated models with cross-validation, metrics (e.g., R², MSE), and interpretability checks to validate performance and generalizability.</li><br>
+  <ul><li>Built two predictive regression models with StatsModels and scikit-learn: one for forecasting cognitive dysfunction risk (using owner questionnaire based on CSLB inputs) and another for generating disease prevention recommendations based on selected variables.</li>
+  <li>Evaluated models with cross-validation, metrics (e.g., R², MSE), and interpretability checks to validate performance and generalizability.</li></ul><br>
 <b>Application Deployment</b>
-  <li>Built and deployed a cross-platform Streamlit application for dog health analytics, with interactive questionnaires, follow-up assessments, breed-specific disease cautions, cognitive dysfunction predictions and disease prevention recommendations.</li>
-  <li>Used Docker for reproducible deployment of the complete pipeline across Windows, macOS, and Linux, including dependency management, runtime configuration, and error handling for reliable distribution and execution.</li><br>
+ <ul> <li>Built and deployed a cross-platform Streamlit application for dog health analytics, with interactive questionnaires, follow-up assessments, breed-specific disease cautions, cognitive dysfunction predictions and disease prevention recommendations.</li>
+  <li>Used Docker for reproducible deployment of the complete pipeline across Windows, macOS, and Linux, including dependency management, runtime configuration, and error handling for reliable distribution and execution.</li></ul><br>
 <b>MLOps implementation </b>
-  <li>Integrated MLflow to track machine learning experiments, compare Linear Regression, Ridge 
+ <ul> <li>Integrated MLflow to track machine learning experiments, compare Linear Regression, Ridge 
 Regression, and Random Forest models, log hyperparameters and evaluation metrics (MAE, 
 RMSE, R²), and manage serialized model artifacts for reproducible training. </li>
   <li>Dockerized the Streamlit application by creating a Dockerfile and configuring the application 
@@ -62,8 +62,7 @@ restarts to pull and deploy updated application images whenever changes are push
 into the main branch. </li>
   <li>Deployed the containerized Streamlit application to Microsoft Azure App Service, integrating the 
 trained ML model to provide interactive canine cognitive dysfunction predictions. Webapp url > 
-https://dap-analytic-avengers.azurewebsites.net </li>
-</ul>
+https://dap-analytic-avengers.azurewebsites.net </li></ul>
 </p>
 </details>
 
