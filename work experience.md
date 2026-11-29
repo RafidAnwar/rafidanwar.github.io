@@ -12,6 +12,7 @@ title: "Work Experience"
 </div>
 <div class="job-org">AI Systems in Medicine Lab, TU Darmstadt</div>
 <a class="job-link" href="https://github.com/RafidAnwar/Master_thesis"><i class="fa-brands fa-github"></i> GitHub</a>
+  
 <div class="chips">
 <span class="chip">Python</span>
 <span class="chip">Pandas</span>
@@ -42,6 +43,7 @@ title: "Work Experience"
 </div>
 <div class="job-org">AI Systems in Medicine Lab, TU Darmstadt</div>
 <a class="job-link" href="https://github.com/RafidAnwar/Classification-of-ping-pong-point-outcomes-using-player-reaction-videos"><i class="fa-brands fa-github"></i> GitHub</a>
+  
 <div class="chips">
 <span class="chip">Python</span>
 <span class="chip">MATLAB</span>
@@ -79,6 +81,7 @@ title: "Work Experience"
 <span class="job-date">May 2023 – Sep 2023</span>
 </div>
 <div class="job-org">Ubiquitous Knowledge Processing (UKP) Lab, TU Darmstadt</div>
+  
 <div class="chips">
 <span class="chip">INCEpTION</span>
 <span class="chip">Microsoft Teams</span>
@@ -100,6 +103,7 @@ title: "Work Experience"
 <span class="job-date">May 2019 – Dec 2019</span>
 </div>
 <div class="job-org">Islamic University of Technology, Bangladesh</div>
+  
 <div class="chips">
 <span class="chip">CST Microwave Studio</span>
 <span class="chip">MATLAB</span>
