@@ -469,3 +469,35 @@ a:hover { text-decoration: underline; }
   line-height: 1;
   color: #fff;
 }
+
+/* ---------- Additional information ---------- */
+.info-wide { grid-column: 1 / -1; }
+
+.info-list { display: grid; gap: 0.7rem; }
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #0f181b;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+}
+.skill-card > .info-row { margin-top: 0.2rem; }
+
+.info-title { color: var(--head); font-weight: 700; line-height: 1.4; }
+.info-sub { color: var(--accent-soft); font-size: 0.9rem; }
+.info-text { color: var(--text); margin-top: 0.4rem; }
+
+.level-badge {
+  white-space: nowrap;
+  background: #33261c;
+  color: #f0c66b;
+  border: 1px solid #6b4a2a;
+  border-radius: 999px;
+  padding: 0.1rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
