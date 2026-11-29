@@ -11,8 +11,6 @@ title: "Work Experience"
 <span class="job-date">Sep 2025 – Nov 2025</span>
 </div>
 <div class="job-org">AI Systems in Medicine Lab, TU Darmstadt</div>
-<a class="job-link" href="https://github.com/RafidAnwar/Master_thesis"><i class="fa-brands fa-github"></i> GitHub</a>
-  
 <div class="chips">
 <span class="chip">Python</span>
 <span class="chip">Pandas</span>
@@ -28,6 +26,7 @@ title: "Work Experience"
 <li>Trained a 2-layer, 8-head Self-Attention Transformer for sequential classification, achieving <span class="metric">84.38%</span> accuracy and <span class="metric">83.20%</span> AUC.</li>
 <li>Documented preprocessing, dataset structures, and model workflows to support reproducible experiments.</li>
 <li>Collaborated with multidisciplinary research teams and communicated analytical findings through Power BI dashboards.</li>
+<li><a class="job-link" href="https://github.com/RafidAnwar/Classification-of-ping-pong-point-outcomes-using-player-reaction-videos"><i class="fa-brands fa-github"></i> GitHub</a></li>
 </ul>
 <div class="job-media">
 <figure><img src="/msc/kismed1.png" alt="Photo 1"><figcaption>Annotated screenshot of players using yolo11 pose estimation.</figcaption></figure>
@@ -42,7 +41,6 @@ title: "Work Experience"
 <span class="job-date">Apr 2025 – Oct 2025</span>
 </div>
 <div class="job-org">AI Systems in Medicine Lab, TU Darmstadt</div>
-<a class="job-link" href="https://github.com/RafidAnwar/Classification-of-ping-pong-point-outcomes-using-player-reaction-videos"><i class="fa-brands fa-github"></i> GitHub</a>
   
 <div class="chips">
 <span class="chip">Python</span>
@@ -61,6 +59,8 @@ title: "Work Experience"
 <li>Developed a two-layer LSTM classifier with TensorFlow, validated via cross-validation on the Lichtenberg HPC cluster.</li>
 <li>Achieved <span class="metric">73.02%</span> accuracy and <span class="metric">85.76%</span> AUC and improved model performance by <span class="metric">12.03%</span> over unimodal baselines.</li>
 <li>Applied Uncertainty Quantification based XAI methods to assess prediction confidence and analyze model reliability.</li>
+<li> 
+<a class="job-link" href="https://github.com/RafidAnwar/Master_thesis"><i class="fa-brands fa-github"></i> GitHub</a></li>
 </ul>
 
 <div class="job-media">
