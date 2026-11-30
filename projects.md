@@ -141,9 +141,18 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 <h3 class="proj-title">DTMF Touch-Tone Analysis</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Audio signals</span></div>
 <p>Analysis of touch-tone dialing with DTMF signaling using audio signal processing in MATLAB.</p>
-<!-- PICTURES / VIDEO: remove the markers and add media here
-<div class="proj-media"><figure><img src="/dtmf1.png" alt="DTMF"></figure></div>
--->
+<details class="proj-details">
+<summary>More details</summary>
+<p>
+<b>Objectives:</b> <br>
+This project consisted of two main parts: Part A involved creating a touchtone keypad to generate corresponding DTMF tones and save an 11-digit number as an audio file. Part B centered on decoding a given audio file to determine an 8-digit number and display it in a GUI window. It demonstrated real-world applications of signal processing and user interface design by using MATLAB's functions and GUI features for touchtone signal analysis.<br>
+<b>Implementation:</b>
+<ul><li>Using Matlabs GUI design tools made the basic interface of the DTMF keypad and then wrote the basic codes to show the button pressed on my gui text bar and generating the specific key sounds.</li>
+<li>For the second part another GUI Window was designed where the user would upload the audio file which will be analyzed using the “audioread” function and according to the specific frequency of DTMF keys the result will be decoded.</li>
+</ul>
+</p>
+</details>
+<div class="proj-media"><figure><img src="/msc/dtmf.png" alt="DTMF"><figcaption>User interface.</figcaption>Designed Keypad and key tone decoder in Matlab GUI</figure></div>
 </div>
 
 <div class="proj proj-small">
@@ -151,6 +160,12 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 <h3 class="proj-title">Person Recognition by Voice</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Voice detection</span></div>
 <p>Person recognition using voice detection, implemented in MATLAB.</p>
+
+<details class="proj-details">
+<summary>More details</summary>
+<p>PASTE A LONGER DESCRIPTION HERE.</p>
+</details>
+
 <!-- PICTURES / VIDEO: remove the markers and add media here
 <div class="proj-media"><figure><img src="/voice1.png" alt="Voice"></figure></div>
 -->
