@@ -138,7 +138,7 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 
 <div class="proj proj-small">
 <span class="proj-badge">Signal Processing</span>
-<h3 class="proj-title">DTMF Touch-Tone Analysis</h3>
+<h3 class="proj-title">ANALYSIS OF TOUCHTONE DIALING WITH DTMF SIGNALING VIA MATLAB FOR AUDIO SIGNAL PROCESSING </h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Audio signals</span></div>
 <p>Analysis of touch-tone dialing with DTMF signaling using audio signal processing in MATLAB.</p>
 <details class="proj-details">
@@ -152,23 +152,29 @@ This project consisted of two main parts: Part A involved creating a touchtone k
 </ul>
 </p>
 </details>
-<div class="proj-media"><figure><img src="/msc/dtmf.png" alt="DTMF"><figcaption>User interface.</figcaption>Designed Keypad and key tone decoder in Matlab GUI</figure></div>
+<div class="proj-media"><figure><img src="/msc/dtmf.png" alt="DTMF"><figcaption>Designed Keypad and key tone decoder in Matlab GUI</figcaption></figure></div>
 </div>
 
 <div class="proj proj-small">
 <span class="proj-badge">Signal Processing</span>
-<h3 class="proj-title">Person Recognition by Voice</h3>
+<h3 class="proj-title">PERSON RECOGNITION BY VOICE DETECTION USING MATLAB</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Voice detection</span></div>
 <p>Person recognition using voice detection, implemented in MATLAB.</p>
 
 <details class="proj-details">
 <summary>More details</summary>
-<p>PASTE A LONGER DESCRIPTION HERE.</p>
+<p>
+<b>Objectives:</b> <br>
+This project's objective is to create a voice recognition system that can recognize people by their speech using MATLAB. When a user says a particular word or phrase (like "IUT"), the system will analyze their distinct vocal features to differentiate between registered users. If it recognizes the speaker, the system will give back their identification; if not, it will say, "You are an unknown person to me."<br>
+<b>Implementation:</b>
+<ul><li>Initially, I developed a voice recording system in MATLAB using built-in functions to record the voices of team members and create a dataset.</li>
+<li>Next, a user-defined function was implemented for speech recognition, utilizing the cross-correlation technique to compare voice samples. The test voice was recorded and matched against the stored dataset, with the result determined by identifying the maximum correlation value.</li>
+<li>Finally, a Graphical User Interface (GUI) was designed that allows new users to record test files and run the speech recognition function which would generate the result and tell if the user is one of the registered users or not.</li>
+</ul>
+</p>
 </details>
-
-<!-- PICTURES / VIDEO: remove the markers and add media here
-<div class="proj-media"><figure><img src="/voice1.png" alt="Voice"></figure></div>
--->
+<div class="proj-media"><figure><img src="/msc/voice.png" alt="DTMF"><figcaption>Designed GUI for voice recording and detection in MATLAB</figcaption></figure></div>
+</div>
 </div>
 
 <div class="proj proj-small">
