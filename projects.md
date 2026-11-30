@@ -123,17 +123,23 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 
 </div>
 
-<h2 class="proj-section">More projects</h2>
-<div class="proj-grid">
-
-<div class="proj proj-small">
+<div class="proj">
 <span class="proj-badge">Digital Logic</span>
-<h3 class="proj-title">PCB-Based Calculator</h3>
-<div class="chips"><span class="chip">Proteus</span><span class="chip">PCB design</span></div>
+<h3 class="proj-title">Designing and Hardware Implementation of a Basic Calculator Using Digital Logic Circuits on A PCB </h3>
+<div class="chips"><span class="chip">Proteus Design Suite</span><span class="chip">PCB design</span></div>
 <p>Arithmetic operations built from digital logic circuits in Proteus and implemented on a PCB.</p>
-<!-- PICTURES / VIDEO: remove the markers and add media here
-<div class="proj-media"><figure><img src="/pcb1.png" alt="PCB"></figure></div>
--->
+<details class="proj-details">
+<summary>More details</summary>
+<p>
+<b>Objectives:</b> <br>
+The project was about designing calculator with logic circuits which would take two single digit decimal inputs and according to the operator’s choicewould add, subtract, multiply or divide the numbers and show the required output. Here we tried to design a circuit which took two inputs and performed all the four operations beforehand and gave the desired output according to the operator’s choice. <br>
+<b>Implementation:</b> <br>
+The inputs were taken according to the operator and the result was shown in accordance with the operator’s choice by passing the results of each operation through an array of 4 to 1 MUX and then on to the 7 segment display. There were mainly 3 steps of designing:- 1. Simulation using Proteus,2. PCB Designing, 3. Hardware Implementation.
+</p>
+<div class="proj-media"><figure><img src="/msc/calc1.png" alt="calc"><figcaption>Working Schematic of Multiplier</figcaption></figure></div>
+</div>
+<div class="proj-media"><figure><img src="/msc/calc2.png" alt="calc"><figcaption>PCB of Adder/Subtractor</figcaption></figure></div>
+</div>
 </div>
 
 <div class="proj">
@@ -173,7 +179,7 @@ This project's objective is to create a voice recognition system that can recogn
 </ul>
 </p>
 </details>
-<div class="proj-media"><figure><img src="/msc/voice.png" alt="DTMF"><figcaption>Designed GUI for voice recording and detection in MATLAB</figcaption></figure></div>
+<div class="proj-media"><figure><img src="/msc/voice.png" alt="voice"><figcaption>Designed GUI for voice recording and detection in MATLAB</figcaption></figure></div>
 </div>
 </div>
 
