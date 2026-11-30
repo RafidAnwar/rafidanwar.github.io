@@ -136,6 +136,7 @@ The project was about designing calculator with logic circuits which would take 
 <b>Implementation:</b> <br>
 The inputs were taken according to the operator and the result was shown in accordance with the operator’s choice by passing the results of each operation through an array of 4 to 1 MUX and then on to the 7 segment display. There were mainly 3 steps of designing:- 1. Simulation using Proteus,2. PCB Designing, 3. Hardware Implementation.
 </p>
+</details>
 <div class="proj-media"><figure><img src="/msc/calc1.png" alt="calc"><figcaption>Working Schematic of Multiplier</figcaption></figure></div>
 </div>
 <div class="proj-media"><figure><img src="/msc/calc2.png" alt="calc"><figcaption>PCB of Adder/Subtractor</figcaption></figure></div>
