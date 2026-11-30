@@ -3,7 +3,6 @@ layout: default
 permalink: /projects/
 title: "Projects"
 ---
-<h2 class="proj-section">Featured projects</h2>
 <div class="proj-list">
 
 <div class="proj">
@@ -121,11 +120,9 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 -->
 </div>
 
-</div>
-
 <div class="proj">
 <div class="proj-top">
-<span class="proj-badge">Digital Logic</span>
+<span class="proj-badge">Digital Logic</span> </div>
 <h3 class="proj-title">Designing and Hardware Implementation of a Basic Calculator Using Digital Logic Circuits on A PCB </h3>
 <div class="chips"><span class="chip">Proteus Design Suite</span><span class="chip">PCB design</span></div>
 <p>Arithmetic operations built from digital logic circuits in Proteus and implemented on a PCB.</p>
@@ -138,15 +135,22 @@ The project was about designing calculator with logic circuits which would take 
 The inputs were taken according to the operator and the result was shown in accordance with the operator’s choice by passing the results of each operation through an array of 4 to 1 MUX and then on to the 7 segment display. There were mainly 3 steps of designing:- 1. Simulation using Proteus,2. PCB Designing, 3. Hardware Implementation.
 </p>
 </details>
-<div class="proj-media"><figure><img src="/msc/calc1.png" alt="calc"><figcaption>Working Schematic of Multiplier</figcaption></figure></div></div>
-<div class="proj-media"><figure><img src="/msc/calc2.png" alt="calc"><figcaption>PCB of Adder/Subtractor</figcaption></figure></div></div>
+<div class="proj-media">
+  <figure>
+    <img src="/msc/calc1.png" alt="Multiplier schematic">
+    <figcaption>Working Schematic of Multiplier</figcaption>
+  </figure>
 
+  <figure>
+    <img src="/msc/calc2.png" alt="Adder/Subtractor PCB">
+    <figcaption>PCB of Adder/Subtractor</figcaption>
+  </figure>
 </div>
 </div>
 
 <div class="proj">
 <div class="proj-top">
-<span class="proj-badge">Signal Processing</span>
+<span class="proj-badge">Signal Processing</span></div>
 <h3 class="proj-title">ANALYSIS OF TOUCHTONE DIALING WITH DTMF SIGNALING VIA MATLAB FOR AUDIO SIGNAL PROCESSING </h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Audio signals</span></div>
 <p>Analysis of touch-tone dialing with DTMF signaling using audio signal processing in MATLAB.</p>
@@ -163,11 +167,10 @@ This project consisted of two main parts: Part A involved creating a touchtone k
 </details>
 <div class="proj-media"><figure><img src="/msc/dtmf.png" alt="DTMF"><figcaption>Designed Keypad and key tone decoder in Matlab GUI</figcaption></figure></div>
 </div>
-</div>
 
 <div class="proj">
 <div class="proj-top">
-<span class="proj-badge">Signal Processing</span>
+<span class="proj-badge">Signal Processing</span></div>
 <h3 class="proj-title">PERSON RECOGNITION BY VOICE DETECTION USING MATLAB</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Voice detection</span></div>
 <p>Person recognition using voice detection, implemented in MATLAB.</p>
@@ -186,17 +189,15 @@ This project's objective is to create a voice recognition system that can recogn
 </details>
 <div class="proj-media"><figure><img src="/msc/voice.png" alt="voice"><figcaption>Designed GUI for voice recording and detection in MATLAB</figcaption></figure></div>
 </div>
-</div>
 
 <div class="proj">
 <div class="proj-top">
-<span class="proj-badge">Signal Processing</span>
+<span class="proj-badge">Signal Processing</span></div>
 <h3 class="proj-title">Digital Filter Design</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Simulink</span></div>
 <p>Design and analysis of digital filters with a comparative assessment of Butterworth and Chebyshev filters.</p>
 <!-- PICTURES / VIDEO: remove the markers and add media here
 <div class="proj-media"><figure><img src="/filter1.png" alt="Filters"></figure></div>
 -->
-</div>
 </div>
 </div>
