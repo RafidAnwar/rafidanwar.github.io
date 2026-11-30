@@ -136,7 +136,7 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 -->
 </div>
 
-<div class="proj proj-small">
+<div class="proj">
 <span class="proj-badge">Signal Processing</span>
 <h3 class="proj-title">ANALYSIS OF TOUCHTONE DIALING WITH DTMF SIGNALING VIA MATLAB FOR AUDIO SIGNAL PROCESSING </h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Audio signals</span></div>
@@ -155,7 +155,7 @@ This project consisted of two main parts: Part A involved creating a touchtone k
 <div class="proj-media"><figure><img src="/msc/dtmf.png" alt="DTMF"><figcaption>Designed Keypad and key tone decoder in Matlab GUI</figcaption></figure></div>
 </div>
 
-<div class="proj proj-small">
+<div class="proj">
 <span class="proj-badge">Signal Processing</span>
 <h3 class="proj-title">PERSON RECOGNITION BY VOICE DETECTION USING MATLAB</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Voice detection</span></div>
@@ -177,7 +177,7 @@ This project's objective is to create a voice recognition system that can recogn
 </div>
 </div>
 
-<div class="proj proj-small">
+<div class="proj">
 <span class="proj-badge">Signal Processing</span>
 <h3 class="proj-title">Digital Filter Design</h3>
 <div class="chips"><span class="chip">MATLAB</span><span class="chip">Simulink</span></div>
