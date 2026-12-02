@@ -18,4 +18,6 @@ title: "Certifications"
 
 - **Microsoft Azure Fundamentals (AZ-900) Cert Prep by Microsoft Press - LinkedInLearning - [Certificate](https://www.linkedin.com/learning/certificates/b084743c219631d43db6d58b9d42a7f5290757959fd4ecca54e5a54c4e288c0a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BzGE5T1UqT4%2BetM2HvWAZFQ%3D%3D)**
 
+- **MLOps: Fundamentals of CI/CD and Model Deployment - LinkedInLearning - [Certificate]([https://courses.opencv.org/certificates/ac26c85479cb42e7b8f6f4da8a2da088](https://www.linkedin.com/learning/certificates/98fadafea8f00df6f69db35585f132492219ebb07be34a220c1951510d78d90f?trk=share_certificate))**
+
 - **Keras Bootcamp for Image Analysis — OpenCV University - [Certificate](https://courses.opencv.org/certificates/ac26c85479cb42e7b8f6f4da8a2da088)**
