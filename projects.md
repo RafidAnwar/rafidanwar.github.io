@@ -107,11 +107,12 @@ https://dap-analytic-avengers.azurewebsites.net </li></ul>
 </details>
 -->
 
-<!-- PICTURES: upload images to the main folder, then remove the markers
 <div class="proj-media">
-<figure><img src="/opamp1.png" alt="Schematic"><figcaption>Add a caption.</figcaption></figure>
+<figure><img src="/msc/cadence1.png" alt="Schematic"><figcaption>OPAMP schematic diagram.</figcaption></figure>
+<figure><img src="/msc/cadence2.png" alt="graph"><figcaption>Input/Output Voltage Swing.</figcaption></figure>
+<figure><img src="/msc/cadence3.png" alt="layout"><figcaption>OPAMP layout design.</figcaption></figure>
+<figure><img src="/msc/cadence4.png" alt="bgr"><figcaption>BGR Layout.</figcaption></figure>
 </div>
--->
 
 <!-- VIDEO (YouTube): remove the markers and replace VIDEO_ID
 <div class="video-wrap">
