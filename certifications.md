@@ -22,4 +22,4 @@ title: "Certifications"
 
 - **Advanced AI Chatbots: Build, Evaluate, and Deploy Agents RAG Chatbots - [Certificate](https://courses.opencv.org/certificates/ac26c85479cb42e7b8f6f4da8a2da088)**
 
-- **Keras Bootcamp for Image Analysis — OpenCV University - [Certificate]([https://courses.opencv.org/certificates/ac26c85479cb42e7b8f6f4da8a2da088](https://www.linkedin.com/learning/certificates/d23570f57e29202f96075bfcb8075ac8e28b53e312b6dfbc822511e3fc5dedd3?trk=share_certificate))**
+- **Keras Bootcamp for Image Analysis — OpenCV University - [Certificate](https://www.linkedin.com/learning/certificates/d23570f57e29202f96075bfcb8075ac8e28b53e312b6dfbc822511e3fc5dedd3?trk=share_certificate)**
